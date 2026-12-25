@@ -71,6 +71,8 @@ class PynputBackend:
         name = str(key)
         vk = _physical_id(key)
         if vk is not None:
+            if vk in self._held:      # autopowtórzenie przytrzymanego klawisza
+                return
             self._held[vk] = name
         self._on_press(name, t)
 

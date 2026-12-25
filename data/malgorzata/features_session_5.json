@@ -1,42 +1,42 @@
 {
   "meta": {
-    "total_keystrokes": 1795,
-    "total_chars": 1266,
+    "total_keystrokes": 1792,
+    "total_chars": 1263,
     "session_duration": 363.325
   },
   "dwell_time": {
-    "mean": 0.108627,
-    "std": 0.024292,
-    "min": 0.041548,
-    "max": 0.17964,
-    "median": 0.105517,
-    "count": 1166,
-    "outliers_removed": 87
+    "mean": 0.109371,
+    "std": 0.022719,
+    "min": 0.049019,
+    "max": 0.174017,
+    "median": 0.106794,
+    "count": 1629,
+    "outliers_removed": 78
   },
   "flight_time": {
-    "mean": 0.047053,
-    "std": 0.095059,
+    "mean": 0.046967,
+    "std": 0.094799,
     "min": -0.214191,
-    "max": 0.323779,
+    "max": 0.317564,
     "median": 0.04239,
-    "count": 1585,
-    "outliers_removed": 120
+    "count": 1583,
+    "outliers_removed": 119
   },
   "iki": {
-    "mean": 0.155991,
-    "std": 0.082954,
+    "mean": 0.156272,
+    "std": 0.082767,
     "min": 0.000455,
     "max": 0.397044,
-    "median": 0.151872,
-    "count": 1668,
+    "median": 0.151924,
+    "count": 1665,
     "outliers_removed": 124
   },
   "typing_speed": {
-    "wpm": 44.5,
-    "cps": 3.7083
+    "wpm": 44.39,
+    "cps": 3.6995
   },
-  "error_rate": 0.0695,
-  "avg_burst_len": 3.8537,
+  "error_rate": 0.0697,
+  "avg_burst_len": 3.839,
   "shift_ratio": 0.0016,
   "special_keys": {
     "shift_left": {
@@ -113,15 +113,15 @@
     },
     "alt_right": {
       "dwell": {
-        "mean": 0,
-        "std": 0,
-        "min": 0,
-        "max": 0,
-        "median": 0,
-        "count": 0,
-        "outliers_removed": 0
+        "mean": 0.141406,
+        "std": 0.038612,
+        "min": 0.073096,
+        "max": 0.229823,
+        "median": 0.135222,
+        "count": 90,
+        "outliers_removed": 4
       },
-      "count": 0
+      "count": 94
     }
   },
   "top_keys": {
@@ -881,7 +881,7 @@
       "kk_outliers": 0,
       "rk_mean": 0.069129,
       "rk_count": 12,
-      "rk_outliers": 1
+      "rk_outliers": 0
     },
     "'y'|Key.space": {
       "kk_mean": 0.137175,

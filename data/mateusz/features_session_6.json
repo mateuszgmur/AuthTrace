@@ -5,13 +5,13 @@
     "session_duration": 249.486
   },
   "dwell_time": {
-    "mean": 0.106393,
-    "std": 0.020906,
-    "min": 0.048978,
-    "max": 0.176022,
-    "median": 0.106042,
-    "count": 741,
-    "outliers_removed": 114
+    "mean": 0.105779,
+    "std": 0.022438,
+    "min": 0.046041,
+    "max": 0.168593,
+    "median": 0.104033,
+    "count": 1578,
+    "outliers_removed": 47
   },
   "flight_time": {
     "mean": 0.009233,
@@ -113,15 +113,15 @@
     },
     "alt_right": {
       "dwell": {
-        "mean": 0,
-        "std": 0,
-        "min": 0,
-        "max": 0,
-        "median": 0,
-        "count": 0,
-        "outliers_removed": 0
+        "mean": 0.107192,
+        "std": 0.013023,
+        "min": 0.085747,
+        "max": 0.13987,
+        "median": 0.105862,
+        "count": 90,
+        "outliers_removed": 8
       },
-      "count": 0
+      "count": 98
     }
   },
   "top_keys": {

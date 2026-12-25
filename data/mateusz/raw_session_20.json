@@ -1,0 +1,5912 @@
+[
+  {
+    "event": "press",
+    "key": "Key.shift_r",
+    "t": 1159048.5391745
+  },
+  {
+    "event": "press",
+    "key": "'K'",
+    "t": 1159049.221214
+  },
+  {
+    "event": "release",
+    "key": "'K'",
+    "t": 1159049.3301924
+  },
+  {
+    "event": "release",
+    "key": "Key.shift_r",
+    "t": 1159049.3310503
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159049.4405706
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159049.5311886
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159049.5492006
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159049.6131438
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159049.6733355
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159049.7002052
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159049.7681356
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159049.8012054
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159049.8344923
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159049.910232
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159049.9230991
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159050.0012004
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159050.0015152
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159050.0282266
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159050.0341855
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159050.1101586
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159050.1104426
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159050.1342362
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159050.2212262
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159050.3203156
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159050.558198
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159050.5584788
+  },
+  {
+    "event": "press",
+    "key": "'ń'",
+    "t": 1159050.6153784
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159050.6821546
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159050.6823733
+  },
+  {
+    "event": "release",
+    "key": "'ń'",
+    "t": 1159050.6912092
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159050.8583985
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159050.9608255
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159050.9882
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159051.026139
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159051.0322
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159051.1112444
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159051.1538301
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159051.2618335
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159051.2812378
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159051.3858259
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159051.3862596
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159051.4844465
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159051.577265
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159051.5775691
+  },
+  {
+    "event": "press",
+    "key": "'ż'",
+    "t": 1159051.6959105
+  },
+  {
+    "event": "release",
+    "key": "'ż'",
+    "t": 1159051.7958429
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159051.9062874
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159051.9065768
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159052.0622547
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159052.134224
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159052.1503433
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159052.262322
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159052.32166
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159052.3220012
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159052.5282718
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159052.5285422
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159052.6242498
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159052.6882332
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159052.8132692
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159052.8135089
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159053.0132975
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159053.0135392
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159053.1155459
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159053.2144967
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159053.4053469
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159053.4056593
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159053.5655974
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159053.6805633
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159053.785984
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159053.8673209
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159053.8676309
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159053.8844546
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159053.9774419
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159054.0673953
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159054.0874136
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159054.1485218
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159054.1834422
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159054.2074433
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159054.3375953
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159054.3864351
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159054.4144324
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159054.4605238
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159054.5044533
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159054.5614418
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159054.6193912
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159054.6373485
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159054.6375661
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159054.7014607
+  },
+  {
+    "event": "press",
+    "key": "'ć'",
+    "t": 1159054.7194387
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159054.7763248
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159054.7764923
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159054.7843194
+  },
+  {
+    "event": "release",
+    "key": "'ć'",
+    "t": 1159054.8054152
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159054.8605763
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159054.8663263
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159054.9516571
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159054.9654045
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159055.0324596
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159055.1353958
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159055.1356699
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159055.1921427
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159055.2493363
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159055.2495167
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159055.265364
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159055.2984413
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159055.3674445
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159055.4096288
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159055.4984971
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159055.5263692
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159055.5524848
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159055.6323798
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159055.650468
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159055.6924912
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159055.768473
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159055.901646
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159055.9504726
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159056.0084943
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159056.0404837
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159056.1945041
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159056.303505
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159056.5905748
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159056.6637344
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159056.7125674
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159056.749472
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159056.8556731
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159056.9037403
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159056.9305299
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159056.9705313
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159057.042495
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159057.0604927
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159057.0884883
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159057.1624462
+  },
+  {
+    "event": "press",
+    "key": "','",
+    "t": 1159057.2911139
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159057.3714826
+  },
+  {
+    "event": "release",
+    "key": "','",
+    "t": 1159057.3914977
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159057.4619235
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159057.516694
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159057.5825612
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159057.6827061
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159057.7321881
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159057.7865971
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159057.8307043
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159057.9216959
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159057.9947556
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159058.0811485
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159058.1807584
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159058.2224854
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159058.2625693
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159058.2866002
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159058.3922104
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159058.483585
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159058.4838838
+  },
+  {
+    "event": "press",
+    "key": "'ń'",
+    "t": 1159058.5647848
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159058.6455142
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159058.6456742
+  },
+  {
+    "event": "release",
+    "key": "'ń'",
+    "t": 1159058.6826813
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159058.9517962
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159059.0088106
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159059.1816659
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159059.2315482
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159059.2646575
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159059.2816186
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159059.3335531
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159059.347616
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159059.4679211
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159059.4876523
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159059.5536891
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159059.5596899
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159059.6166358
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159059.6176689
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159059.6496761
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159059.7066997
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159059.7397786
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159059.7876097
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159059.854674
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159059.8782437
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159059.8925893
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159059.9647073
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159060.0488444
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159060.0977355
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159060.1236972
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159060.1976779
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159060.1986433
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159060.2777215
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159060.3594973
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159060.4352745
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159060.5368018
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159060.5646397
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159060.6036711
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159060.7066488
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159060.7216713
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159060.7973022
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159060.8992896
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159060.9718564
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159061.1088211
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159061.1417463
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159061.1997131
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159061.2508432
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159061.330301
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159061.4479056
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159061.4557658
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159061.5399068
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159061.5877995
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159061.5968455
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159061.6989382
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159061.7557996
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159061.8223464
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159061.8308001
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159061.9415094
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159061.9737915
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159062.0228151
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159062.0237458
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159062.0807271
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159062.1318314
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159062.1587951
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159062.2668868
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159062.272763
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159062.376767
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159062.3770064
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159062.3828409
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159062.4099507
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159062.4737919
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159062.4740557
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159062.4829074
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159062.5607828
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159062.6518386
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159062.664819
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159062.7098311
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159062.7820187
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159062.7908343
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159062.8398747
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159062.8728094
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159062.991067
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159063.030817
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159063.0708569
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159063.0877581
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159063.120804
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159063.1898649
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159063.2490038
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159063.3148303
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159063.4259688
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159063.4931139
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159063.5864322
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159063.6530263
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159063.6728907
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159063.6928897
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159063.7744415
+  },
+  {
+    "event": "press",
+    "key": "'.'",
+    "t": 1159063.7918967
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159063.8118225
+  },
+  {
+    "event": "release",
+    "key": "'.'",
+    "t": 1159063.8844375
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159063.8847938
+  },
+  {
+    "event": "press",
+    "key": "Key.shift",
+    "t": 1159063.9327852
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159063.9968473
+  },
+  {
+    "event": "press",
+    "key": "'N'",
+    "t": 1159064.0419506
+  },
+  {
+    "event": "release",
+    "key": "'N'",
+    "t": 1159064.1240345
+  },
+  {
+    "event": "release",
+    "key": "Key.shift",
+    "t": 1159064.1327805
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159064.1419111
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159064.2830053
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159064.3069073
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159064.4039034
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159064.4109059
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159064.4948858
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159064.5784624
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159064.6449394
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159064.7020512
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159064.7258953
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159064.858281
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159064.8586365
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159064.9479521
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159065.0149292
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159065.0152143
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159065.0469871
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159065.3269271
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159065.4021251
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159065.4148324
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159065.4680008
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159065.4879513
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159065.5529215
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159065.6588696
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159065.6590895
+  },
+  {
+    "event": "press",
+    "key": "'ą'",
+    "t": 1159065.7251604
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159065.7578635
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159065.7580838
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159065.8078946
+  },
+  {
+    "event": "release",
+    "key": "'ą'",
+    "t": 1159065.8419942
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159065.9168978
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159066.0551245
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159066.146152
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159066.3549462
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159066.4190532
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159066.4539218
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159066.5000535
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159066.5963286
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159066.6510441
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159066.747111
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159066.7869859
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159066.8270406
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159066.8781742
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159066.9180587
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159066.97803
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159066.9980302
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159067.0360451
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159067.076043
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159067.2090696
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159067.3449625
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159067.44707
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159067.4473025
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159067.4599745
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159067.4610985
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159067.5269552
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159067.5271707
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159067.5420666
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159067.569043
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159067.6399485
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159067.6550634
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159067.7321583
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159067.7590536
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159067.8231127
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159067.8900937
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159067.917102
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159068.0230065
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159068.0232427
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159068.0890995
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159068.1019738
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159068.1021872
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159068.1429996
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159068.201138
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159068.2519725
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159068.2600708
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159068.323114
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159068.4436615
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159068.4921329
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159068.541104
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159068.5591201
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159068.5920723
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159068.6687159
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159068.701074
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159068.8103294
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159068.9032781
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159068.9927373
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159069.0601967
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159069.1511265
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159069.2622595
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159069.3206297
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159069.3692424
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159069.4295094
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159069.4941283
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159069.4944665
+  },
+  {
+    "event": "press",
+    "key": "'ś'",
+    "t": 1159069.5342316
+  },
+  {
+    "event": "release",
+    "key": "'ś'",
+    "t": 1159069.6101861
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159069.6110457
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159069.6112531
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159069.7031874
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159069.8031961
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159069.8041372
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159069.875224
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159069.8951741
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159069.9742042
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159069.9831494
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159070.0920983
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159070.0923361
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159070.1122889
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159070.1321955
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159070.1900968
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159070.1903195
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159070.2142233
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159070.2211742
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159070.3221718
+  },
+  {
+    "event": "press",
+    "key": "','",
+    "t": 1159070.3811981
+  },
+  {
+    "event": "release",
+    "key": "','",
+    "t": 1159070.4642112
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159070.465081
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159070.5531114
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159070.6052067
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159070.6952165
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159070.7042113
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159070.7701145
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159070.7703212
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159070.8212474
+  },
+  {
+    "event": "press",
+    "key": "'ó'",
+    "t": 1159070.8362227
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159070.8851105
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159070.8853118
+  },
+  {
+    "event": "release",
+    "key": "'ó'",
+    "t": 1159070.9362539
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159070.9452101
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159071.0672454
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159071.0952124
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159071.1681192
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159071.2022406
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159071.2771329
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159071.4065414
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159071.4974271
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159071.5874749
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159071.6442719
+  },
+  {
+    "event": "press",
+    "key": "'b'",
+    "t": 1159071.7783674
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159071.8182495
+  },
+  {
+    "event": "release",
+    "key": "'b'",
+    "t": 1159071.899281
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159071.9433013
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159072.026274
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159072.1163115
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159072.1232094
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159072.2492959
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159072.2581903
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159072.2584629
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159072.2783786
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159072.3451879
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159072.3454363
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159072.3704072
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159072.3833035
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159072.460214
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159072.4802983
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159072.55419
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159072.5782937
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159072.6272995
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159072.7093112
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159072.7182913
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159072.846207
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159072.846412
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159072.8953918
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159072.9451973
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159072.9453614
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159072.9772274
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159073.0043881
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159073.0412113
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159073.1081256
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159073.1473032
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159073.1542795
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159073.2562165
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159073.2693406
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159073.3473334
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159073.5097048
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159073.5812954
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159073.6583003
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159073.7683686
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159073.8325442
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159073.9994333
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159074.0082785
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159074.0819897
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159074.1853584
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159074.2783085
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159074.340136
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159074.3963584
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159074.4474115
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159074.4982907
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159074.5714034
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159074.5914054
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159074.7984091
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159074.9084293
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159075.0333203
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159075.1143452
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159075.2073365
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159075.2824611
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159075.3093385
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159075.3314599
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159075.4045491
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159075.4134451
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159075.4916773
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159075.5644725
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159075.6425508
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159075.7156176
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159075.7846976
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159075.8754825
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159075.985628
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159076.0436421
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159076.1526371
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159076.2194836
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159076.2254511
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159076.3265008
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159076.3535123
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159076.3833832
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159076.4164873
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159076.4746351
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159076.4934036
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159076.5735407
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159076.5995889
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159076.8120647
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159076.8424939
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159077.0027299
+  },
+  {
+    "event": "press",
+    "key": "'f'",
+    "t": 1159077.305675
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159077.3404461
+  },
+  {
+    "event": "release",
+    "key": "'f'",
+    "t": 1159077.4155864
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159077.4655908
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159077.5684336
+  },
+  {
+    "event": "press",
+    "key": "'f'",
+    "t": 1159077.6435724
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159077.6634555
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159077.7166058
+  },
+  {
+    "event": "release",
+    "key": "'f'",
+    "t": 1159077.7655303
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159077.8075122
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159077.907937
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159077.9654919
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159077.9925407
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159078.0565908
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159078.0764581
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159078.1395459
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159078.1796067
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159078.2246676
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159078.2325811
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159078.2976045
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159078.4347374
+  },
+  {
+    "event": "press",
+    "key": "'.'",
+    "t": 1159078.4976282
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159078.5375895
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159078.5625088
+  },
+  {
+    "event": "release",
+    "key": "'.'",
+    "t": 1159078.5755629
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159078.6744966
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159078.7406151
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159078.8076265
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159078.8275848
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159078.8976118
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159079.0495139
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159079.1155149
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159079.1995193
+  },
+  {
+    "event": "press",
+    "key": "Key.shift",
+    "t": 1159079.299532
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159079.3065324
+  },
+  {
+    "event": "press",
+    "key": "'N'",
+    "t": 1159079.4406171
+  },
+  {
+    "event": "release",
+    "key": "'N'",
+    "t": 1159079.5257583
+  },
+  {
+    "event": "press",
+    "key": "'A'",
+    "t": 1159079.5496518
+  },
+  {
+    "event": "release",
+    "key": "Key.shift",
+    "t": 1159079.6165663
+  },
+  {
+    "event": "release",
+    "key": "'A'",
+    "t": 1159079.6998406
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159079.8976638
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159079.9546699
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159079.9675618
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159080.0306267
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159080.0576659
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159080.147635
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159080.1987292
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159080.2806994
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159080.3628655
+  },
+  {
+    "event": "press",
+    "key": "'b'",
+    "t": 1159080.4207215
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159080.4357081
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159080.5356593
+  },
+  {
+    "event": "release",
+    "key": "'b'",
+    "t": 1159080.5486458
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159080.6188364
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159080.710658
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159080.7842692
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159080.7927195
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159080.8838023
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159080.8907226
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159080.9636955
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159081.0398652
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159081.1028688
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159081.2006959
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159081.2406524
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159081.2817528
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159081.3587392
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159081.3677014
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159081.4417519
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159081.5438535
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159081.6197739
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159081.7537543
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159081.7540697
+  },
+  {
+    "event": "press",
+    "key": "'ś'",
+    "t": 1159081.8380172
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159081.8638442
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159081.8640298
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159081.9493866
+  },
+  {
+    "event": "release",
+    "key": "'ś'",
+    "t": 1159081.9907356
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159082.0507926
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159082.0587454
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159082.1237826
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159082.130726
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159082.1726983
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159082.1997461
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159082.2636754
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159082.3152045
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159082.3728081
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159082.4057994
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159082.4728362
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159082.4737615
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159082.5637808
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159082.5908039
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159082.65478
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159082.6817958
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159082.7898004
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159082.8228111
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159082.8998083
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159082.9007909
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159082.9838121
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159082.9847864
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159083.0318309
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159083.0958321
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159083.1228171
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159083.1778389
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159083.2048194
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159083.2808365
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159083.2937211
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159083.3675537
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159083.4017555
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159083.425865
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159083.500884
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159083.5208627
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159083.5844214
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159083.6249298
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159083.7579859
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159083.8169098
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159083.8985889
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159084.0778769
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159084.0781831
+  },
+  {
+    "event": "press",
+    "key": "'ś'",
+    "t": 1159084.1275846
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159084.1757692
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159084.1759453
+  },
+  {
+    "event": "release",
+    "key": "'ś'",
+    "t": 1159084.2789683
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159084.2818682
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159084.3699128
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159084.4188612
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159084.4540282
+  },
+  {
+    "event": "press",
+    "key": "','",
+    "t": 1159084.5804685
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159084.6549599
+  },
+  {
+    "event": "release",
+    "key": "','",
+    "t": 1159084.6628999
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159084.7288218
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159084.7378957
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159084.8378203
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159084.8449024
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159084.9293573
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159084.9649409
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159085.0569578
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159085.0898971
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159085.1748249
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159085.2910777
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159085.3480721
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159085.4301314
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159085.4485976
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159085.5341888
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159085.6174073
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159085.6369262
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159085.7089632
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159085.7218979
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159085.866531
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159085.8720041
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159085.9059715
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159085.9520939
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159086.0397638
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159086.357929
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159086.4218653
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159086.5159611
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159086.6229952
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159086.6260479
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159086.7089934
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159086.7219471
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159086.7819805
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159086.7889734
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159086.9701254
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159087.0717047
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159087.2030908
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159087.4132845
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159087.5042174
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159087.511043
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159087.5310548
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159087.5580063
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159087.6326072
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159087.6650746
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159087.7316237
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159087.7449483
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159087.881032
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159087.9220227
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159088.0032298
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159088.0040379
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159088.0851574
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159088.1602259
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159088.2100885
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159088.2440955
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159088.3160542
+  },
+  {
+    "event": "press",
+    "key": "'g'",
+    "t": 1159088.325026
+  },
+  {
+    "event": "release",
+    "key": "'g'",
+    "t": 1159088.4149994
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159088.4756545
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159088.5090541
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159088.5551079
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159088.6412367
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159088.6651199
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159088.7231072
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159088.7561206
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159088.7811197
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159088.8721978
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159088.9150967
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159088.9240572
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159089.0312124
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159089.2771111
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159089.3350266
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159089.4300319
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159089.504065
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159089.6852989
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159089.8122851
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159090.0232077
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159090.0872095
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159090.1631815
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159090.1791726
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159090.2373031
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159090.2631954
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159090.3792869
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159090.4550916
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159090.4751914
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159090.5272142
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159090.5340697
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159090.6273483
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159090.6671522
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159090.6761935
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159090.7258026
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159090.7572223
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159091.0804035
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159091.1382073
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159091.2293185
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159091.3059229
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159091.3792529
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159091.4653648
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159091.538249
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159091.5781206
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159091.5912464
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159091.7112028
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159091.7292834
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159091.8048861
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159091.8562662
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159091.8701562
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159091.9288007
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159091.9702272
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159092.1184259
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159092.2258351
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159092.2382679
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159092.3184166
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159092.3272801
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159092.4324002
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159092.4412238
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159092.5403715
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159092.5552432
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159092.6324489
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159092.6462448
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159092.7173335
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159092.7313154
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159092.8214259
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159092.8884664
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159092.9524706
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159092.9792582
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159093.0434497
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159093.1634838
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159093.220879
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159093.2603441
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159093.2792023
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159093.3073365
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159093.3622803
+  },
+  {
+    "event": "press",
+    "key": "'g'",
+    "t": 1159093.4207917
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159093.4934272
+  },
+  {
+    "event": "release",
+    "key": "'g'",
+    "t": 1159093.5513014
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159093.5790471
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159093.7013131
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159093.7016176
+  },
+  {
+    "event": "press",
+    "key": "'ś'",
+    "t": 1159093.7497154
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159093.8043469
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159093.8046434
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159093.8645598
+  },
+  {
+    "event": "release",
+    "key": "'ś'",
+    "t": 1159093.8783548
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159093.9929158
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159094.0193399
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159094.0743749
+  },
+  {
+    "event": "press",
+    "key": "'.'",
+    "t": 1159094.2145312
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159094.2722645
+  },
+  {
+    "event": "release",
+    "key": "'.'",
+    "t": 1159094.299413
+  },
+  {
+    "event": "press",
+    "key": "Key.shift",
+    "t": 1159094.3453236
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159094.3722716
+  },
+  {
+    "event": "press",
+    "key": "'Z'",
+    "t": 1159094.4306217
+  },
+  {
+    "event": "release",
+    "key": "Key.shift",
+    "t": 1159094.5453307
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159094.5482776
+  },
+  {
+    "event": "release",
+    "key": "'Z'",
+    "t": 1159094.5643526
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159094.6427372
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159094.8315778
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159094.8954403
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159094.9223939
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159094.9854041
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159095.0544387
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159095.1363839
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159095.1763791
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159095.1943824
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159095.2773874
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159095.2814421
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159095.3870684
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159095.4443199
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159095.4646311
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159095.551385
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159095.5664295
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159095.6664765
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159095.6804001
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159095.7564581
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159095.7923933
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159095.8924687
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159095.9174473
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159095.9844762
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159096.1455516
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159096.2369952
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159096.4646132
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159096.5385073
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159096.5584342
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159096.6886366
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159096.7393958
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159096.7874151
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159096.8864937
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159096.9445959
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159097.0546552
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159097.1095052
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159097.1675141
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159097.1685278
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159097.25668
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159097.2645289
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159097.3565201
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159097.3568368
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159097.4055806
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159097.4694292
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159097.4696557
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159097.5055432
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159097.5204492
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159097.614438
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159097.7335537
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159097.8595664
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159098.2975508
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159098.2978168
+  },
+  {
+    "event": "press",
+    "key": "'ź'",
+    "t": 1159098.3252054
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159098.3884515
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159098.3886211
+  },
+  {
+    "event": "release",
+    "key": "'ź'",
+    "t": 1159098.4066232
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159098.5327395
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159098.6176063
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159098.6305328
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159098.6905857
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159098.8095663
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159098.8098307
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159098.8677833
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159098.8955015
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159098.8957174
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159098.9827511
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159099.0276258
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159099.1015821
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159099.1155889
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159099.2095926
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159099.3285902
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159099.3836334
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159099.4786423
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159099.5336665
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159099.5925798
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159099.5935739
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159099.6586522
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159099.6726148
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159099.706654
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159099.8006549
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159099.8735904
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159099.9837847
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159099.9976013
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159100.0837679
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159100.182622
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159100.1828796
+  },
+  {
+    "event": "press",
+    "key": "'ó'",
+    "t": 1159100.222761
+  },
+  {
+    "event": "press",
+    "key": "<87>",
+    "t": 1159100.2906625
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159100.2915713
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159100.2917522
+  },
+  {
+    "event": "release",
+    "key": "'ó'",
+    "t": 1159100.329711
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159100.3906337
+  },
+  {
+    "event": "release",
+    "key": "<87>",
+    "t": 1159100.410845
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159100.4996194
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159100.5912514
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159100.689687
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159100.7045602
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159100.8216697
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159101.5968804
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159101.6877584
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159101.7007296
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159101.7638643
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159101.7727099
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159101.8767711
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159101.8857545
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159101.9439237
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159102.5769809
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159102.6437822
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159102.7547943
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159102.7677971
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159102.8538054
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159102.8587933
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159102.9258106
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159102.999716
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159103.048825
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159103.1177954
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159103.1929735
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159103.2588268
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159103.2857887
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159103.2928338
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159103.356811
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159103.3658184
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159103.4679529
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159103.5258459
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159103.5657966
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159103.5788191
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159103.6199974
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159103.6388571
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159103.7594056
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159103.8263952
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159103.826837
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159103.9304148
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159103.9388697
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159104.0008151
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159104.1114406
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159104.2294656
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159104.3078457
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159104.3081293
+  },
+  {
+    "event": "press",
+    "key": "'ó'",
+    "t": 1159104.3479575
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159104.4062241
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159104.4065702
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159104.4478959
+  },
+  {
+    "event": "release",
+    "key": "'ó'",
+    "t": 1159104.4678753
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159104.5479825
+  },
+  {
+    "event": "press",
+    "key": "'.'",
+    "t": 1159104.6168747
+  },
+  {
+    "event": "release",
+    "key": "'.'",
+    "t": 1159104.7069108
+  },
+  {
+    "event": "press",
+    "key": "Key.shift",
+    "t": 1159104.7218125
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159104.7487808
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159104.866809
+  },
+  {
+    "event": "press",
+    "key": "'C'",
+    "t": 1159104.8819465
+  },
+  {
+    "event": "release",
+    "key": "Key.shift",
+    "t": 1159104.9217961
+  },
+  {
+    "event": "release",
+    "key": "'C'",
+    "t": 1159104.9589351
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159105.0928169
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159105.0930514
+  },
+  {
+    "event": "press",
+    "key": "<72>",
+    "t": 1159105.0999665
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159105.13993
+  },
+  {
+    "event": "release",
+    "key": "<72>",
+    "t": 1159105.1969189
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159105.2127963
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159105.2129997
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159105.2219279
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159105.2999396
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159105.3479167
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159105.402892
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159105.4578096
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159105.6269619
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159105.6928209
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159105.7798881
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159105.8438971
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159105.9293058
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159106.0112959
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159106.1036226
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159106.2038303
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159106.2040019
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159106.2180153
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159106.2239451
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159106.280921
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159106.2812307
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159106.3132826
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159106.5650938
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159106.6379898
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159106.663973
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159106.7641996
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159106.8331221
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159106.892112
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159106.9250123
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159106.9649
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159106.9719892
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159107.0739517
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159107.1430151
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159107.2340025
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159107.303037
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159107.3690416
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159107.3820115
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159107.4440439
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159107.4690139
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159107.5199843
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159107.562049
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159107.5860206
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159107.6260412
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159107.667055
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159107.7620633
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159107.8260376
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159107.8840352
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159107.9110241
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159108.0041455
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159108.0866015
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159108.1060609
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159108.1960458
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159108.2560734
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159108.3311207
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159108.3440603
+  },
+  {
+    "event": "press",
+    "key": "'z'",
+    "t": 1159108.3810961
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159108.4140881
+  },
+  {
+    "event": "release",
+    "key": "'z'",
+    "t": 1159108.4560348
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159108.538644
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159108.6046421
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159108.6440392
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159108.6862407
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159108.806811
+  },
+  {
+    "event": "press",
+    "key": "'s'",
+    "t": 1159108.8460601
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159108.8660808
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159108.9722182
+  },
+  {
+    "event": "release",
+    "key": "'s'",
+    "t": 1159108.9731008
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159109.0642353
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159109.1751106
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159109.1754176
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159109.1821281
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159109.2554747
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159109.2558338
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159109.2791588
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159109.3752011
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159109.4675578
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159109.4680072
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159109.5760868
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159109.6872166
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159109.7601774
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159109.886387
+  },
+  {
+    "event": "press",
+    "key": "'g'",
+    "t": 1159109.9431535
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159109.9852985
+  },
+  {
+    "event": "release",
+    "key": "'g'",
+    "t": 1159110.0702839
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159110.1065038
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159110.1068319
+  },
+  {
+    "event": "press",
+    "key": "'ę'",
+    "t": 1159110.188253
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159110.2010217
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159110.2011959
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159110.2511337
+  },
+  {
+    "event": "release",
+    "key": "'ę'",
+    "t": 1159110.2851667
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159110.367131
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159110.4177274
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159110.49025
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159110.5902665
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159110.6797456
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159110.7521022
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159110.8502067
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159110.9607491
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159111.0362332
+  },
+  {
+    "event": "press",
+    "key": "'p'",
+    "t": 1159111.1952996
+  },
+  {
+    "event": "release",
+    "key": "'p'",
+    "t": 1159111.2612288
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159111.2882288
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159111.3782349
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159111.4423444
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159111.4511973
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159111.5793587
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159111.6061659
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159111.6522969
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159111.7623293
+  },
+  {
+    "event": "press",
+    "key": "'m'",
+    "t": 1159111.7631846
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159111.8295911
+  },
+  {
+    "event": "release",
+    "key": "'m'",
+    "t": 1159111.836218
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159111.9204356
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159111.9271358
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159112.0308105
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159112.0502246
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159112.0943378
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159112.1944154
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159112.2696693
+  },
+  {
+    "event": "press",
+    "key": "'u'",
+    "t": 1159112.3514152
+  },
+  {
+    "event": "release",
+    "key": "'u'",
+    "t": 1159112.4324147
+  },
+  {
+    "event": "press",
+    "key": "','",
+    "t": 1159112.5503831
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159112.6001944
+  },
+  {
+    "event": "release",
+    "key": "','",
+    "t": 1159112.632296
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159112.6903398
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159112.698231
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159112.7912529
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159112.8552369
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159112.8582402
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159112.90519
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159112.9413139
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159113.0323114
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159113.1223294
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159113.1914369
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159113.2563277
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159113.3334461
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159113.3823319
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159113.4093147
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159113.4824773
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159113.4893287
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159113.5223055
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159113.5622782
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159113.5933387
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159113.6523342
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159113.7253818
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159113.8114954
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159113.852227
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159114.246502
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159114.3223781
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159114.4733701
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159114.5633709
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159114.6123763
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159114.6353612
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159114.7533667
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159114.808384
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159114.8424081
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159114.9162859
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159114.9433994
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159115.0253627
+  },
+  {
+    "event": "press",
+    "key": "'n'",
+    "t": 1159115.1451805
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159115.1994149
+  },
+  {
+    "event": "release",
+    "key": "'n'",
+    "t": 1159115.2264121
+  },
+  {
+    "event": "press",
+    "key": "'d'",
+    "t": 1159115.3075404
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159115.3144039
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159115.4349833
+  },
+  {
+    "event": "release",
+    "key": "'d'",
+    "t": 1159115.4354353
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159115.4743622
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159115.6966331
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159115.8575932
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159116.0194831
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159116.1096319
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159116.1233355
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159116.1674895
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159116.2673722
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159116.2675957
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159116.2945495
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159116.3004221
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159116.3204015
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159116.3583434
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159116.3585143
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159116.4080444
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159116.5104357
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159116.5913645
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159116.6256132
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159116.6903941
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159116.767666
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159116.8245983
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159116.8575025
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159116.9264593
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159116.9267403
+  },
+  {
+    "event": "press",
+    "key": "'ł'",
+    "t": 1159116.9345685
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159116.9915028
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159117.0093862
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159117.0096153
+  },
+  {
+    "event": "release",
+    "key": "'ł'",
+    "t": 1159117.0364816
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159117.069645
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159117.1504885
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159117.2076133
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159117.2303854
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159117.2374712
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159117.33048
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159117.3655024
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159117.4406581
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159117.5191113
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159117.591523
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159117.6836251
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159117.7817167
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159117.859553
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159117.8605619
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159117.9175587
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159117.9325199
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159118.3994991
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159118.4984534
+  },
+  {
+    "event": "press",
+    "key": "Key.backspace",
+    "t": 1159118.6144568
+  },
+  {
+    "event": "release",
+    "key": "Key.backspace",
+    "t": 1159118.7225307
+  },
+  {
+    "event": "press",
+    "key": "'l'",
+    "t": 1159118.9657027
+  },
+  {
+    "event": "release",
+    "key": "'l'",
+    "t": 1159119.0407221
+  },
+  {
+    "event": "press",
+    "key": "'i'",
+    "t": 1159119.1405991
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159119.1955545
+  },
+  {
+    "event": "release",
+    "key": "'i'",
+    "t": 1159119.229611
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159119.2305436
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159119.4357266
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159119.5025741
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159119.560702
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159119.6215013
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159119.7296841
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159119.8637701
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159119.9056674
+  },
+  {
+    "event": "press",
+    "key": "'j'",
+    "t": 1159119.963636
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159120.0467138
+  },
+  {
+    "event": "release",
+    "key": "'j'",
+    "t": 1159120.0505927
+  },
+  {
+    "event": "press",
+    "key": "Key.ctrl_l",
+    "t": 1159120.1645768
+  },
+  {
+    "event": "press",
+    "key": "Key.alt_gr",
+    "t": 1159120.1648185
+  },
+  {
+    "event": "press",
+    "key": "'ą'",
+    "t": 1159120.2047352
+  },
+  {
+    "event": "release",
+    "key": "Key.ctrl_l",
+    "t": 1159120.2545694
+  },
+  {
+    "event": "release",
+    "key": "Key.alt_gr",
+    "t": 1159120.2547928
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159120.280667
+  },
+  {
+    "event": "release",
+    "key": "'ą'",
+    "t": 1159120.3066499
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159120.3876494
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159120.3906414
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159120.4556842
+  },
+  {
+    "event": "press",
+    "key": "'o'",
+    "t": 1159120.5566898
+  },
+  {
+    "event": "press",
+    "key": "'w'",
+    "t": 1159120.5836473
+  },
+  {
+    "event": "release",
+    "key": "'o'",
+    "t": 1159120.6476951
+  },
+  {
+    "event": "release",
+    "key": "'w'",
+    "t": 1159120.6656811
+  },
+  {
+    "event": "press",
+    "key": "'y'",
+    "t": 1159120.7166686
+  },
+  {
+    "event": "press",
+    "key": "Key.space",
+    "t": 1159120.7835993
+  },
+  {
+    "event": "release",
+    "key": "'y'",
+    "t": 1159120.8237762
+  },
+  {
+    "event": "release",
+    "key": "Key.space",
+    "t": 1159120.8745723
+  },
+  {
+    "event": "press",
+    "key": "'c'",
+    "t": 1159120.9346868
+  },
+  {
+    "event": "press",
+    "key": "'h'",
+    "t": 1159120.9986866
+  },
+  {
+    "event": "release",
+    "key": "'c'",
+    "t": 1159121.0186847
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159121.0736902
+  },
+  {
+    "event": "release",
+    "key": "'h'",
+    "t": 1159121.0866748
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159121.1636675
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159121.1766937
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159121.2726831
+  },
+  {
+    "event": "press",
+    "key": "'a'",
+    "t": 1159121.2876787
+  },
+  {
+    "event": "press",
+    "key": "'t'",
+    "t": 1159121.4316537
+  },
+  {
+    "event": "release",
+    "key": "'a'",
+    "t": 1159121.4577306
+  },
+  {
+    "event": "release",
+    "key": "'t'",
+    "t": 1159121.5158087
+  },
+  {
+    "event": "press",
+    "key": "'k'",
+    "t": 1159121.5166704
+  },
+  {
+    "event": "release",
+    "key": "'k'",
+    "t": 1159121.6239242
+  },
+  {
+    "event": "press",
+    "key": "'e'",
+    "t": 1159121.6577417
+  },
+  {
+    "event": "press",
+    "key": "'r'",
+    "t": 1159121.7487469
+  },
+  {
+    "event": "release",
+    "key": "'e'",
+    "t": 1159121.7826724
+  },
+  {
+    "event": "press",
+    "key": "'.'",
+    "t": 1159121.8388564
+  },
+  {
+    "event": "release",
+    "key": "'r'",
+    "t": 1159121.845684
+  },
+  {
+    "event": "release",
+    "key": "'.'",
+    "t": 1159121.9468815
+  }
+]

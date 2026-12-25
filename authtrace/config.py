@@ -16,6 +16,7 @@ MIN_EVENTS = 20
 DWELL_MAX = 2.0              # press -> release tego samego klawisza
 FLIGHT_RANGE = (-0.5, 3.0)   # release poprzedniego -> press następnego (ujemny = nakładanie)
 IKI_MAX = 3.0                # press -> press
+REPEAT_GAP_MAX = 1.1         # maks. odstęp autopowtórzeń (opóźnienie systemu to zwykle <= 1 s)
 ACTIVE_IKI_MAX = 2.0         # IKI liczone do "aktywnego" czasu pisania (WPM / CPS)
 BIGRAM_KK_MAX = 1.5          # bigram: press -> press
 BIGRAM_RK_RANGE = (-0.3, 1.5)  # bigram: release -> press

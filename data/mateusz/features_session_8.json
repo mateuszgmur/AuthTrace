@@ -1,34 +1,34 @@
 {
   "meta": {
-    "total_keystrokes": 1840,
+    "total_keystrokes": 1828,
     "total_chars": 1288,
     "session_duration": 224.486
   },
   "dwell_time": {
-    "mean": 0.103082,
-    "std": 0.024075,
-    "min": 0.038786,
+    "mean": 0.102968,
+    "std": 0.024185,
+    "min": 0.033941,
     "max": 0.172988,
-    "median": 0.100029,
-    "count": 1764,
-    "outliers_removed": 62
+    "median": 0.100023,
+    "count": 1768,
+    "outliers_removed": 60
   },
   "flight_time": {
-    "mean": 0.008008,
-    "std": 0.076429,
-    "min": -0.237018,
+    "mean": 0.008522,
+    "std": 0.075878,
+    "min": -0.218204,
     "max": 0.260152,
-    "median": -0.006892,
-    "count": 1794,
-    "outliers_removed": 45
+    "median": -0.00688,
+    "count": 1789,
+    "outliers_removed": 38
   },
   "iki": {
-    "mean": 0.111376,
-    "std": 0.064615,
+    "mean": 0.111927,
+    "std": 0.06448,
     "min": 0.000156,
     "max": 0.316173,
-    "median": 0.101528,
-    "count": 1789,
+    "median": 0.105992,
+    "count": 1777,
     "outliers_removed": 50
   },
   "typing_speed": {
@@ -36,8 +36,8 @@
     "cps": 5.7376
   },
   "error_rate": 0.0877,
-  "avg_burst_len": 4.8418,
-  "shift_ratio": 0.028,
+  "avg_burst_len": 4.8142,
+  "shift_ratio": 0.0186,
   "special_keys": {
     "shift_left": {
       "dwell": {
@@ -53,15 +53,15 @@
     },
     "shift_right": {
       "dwell": {
-        "mean": 0.975945,
-        "std": 0.0,
-        "min": 0.975945,
+        "mean": 0.372649,
+        "std": 0.522547,
+        "min": 0.061999,
         "max": 0.975945,
-        "median": 0.975945,
-        "count": 1,
+        "median": 0.080003,
+        "count": 3,
         "outliers_removed": 0
       },
-      "count": 15
+      "count": 3
     },
     "space": {
       "dwell": {
@@ -147,14 +147,6 @@
     "'ł'": 29
   },
   "bigram_stats": {
-    "Key.shift_r|Key.shift_r": {
-      "kk_mean": 0.031787,
-      "kk_count": 11,
-      "kk_outliers": 1,
-      "rk_mean": -0.191977,
-      "rk_count": 6,
-      "rk_outliers": 0
-    },
     "Key.space|Key.ctrl_l": {
       "kk_mean": 0.112798,
       "kk_count": 5,

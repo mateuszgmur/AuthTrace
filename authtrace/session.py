@@ -57,10 +57,12 @@ class CollectorSession:
 
     # ------------------------------------------------ callbacki z wątku backendu
     def _record(self, kind: str, key: str, t: float):
-        if not self._recording:
-            return
         event = {"event": kind, "key": key, "t": t}
         with self._lock:
+            # W pauzie nie zapisujemy nowych klawiszy, ale domykamy te, których
+            # press już jest w buforze (inaczej zostałby bez pary).
+            if not self._recording and not (kind == "release" and key in self._down):
+                return
             if kind == "press":
                 self._down.add(key)
             elif key in self._down:

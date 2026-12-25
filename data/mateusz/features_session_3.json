@@ -1,34 +1,34 @@
 {
   "meta": {
-    "total_keystrokes": 800,
+    "total_keystrokes": 799,
     "total_chars": 592,
     "session_duration": 523.181
   },
   "dwell_time": {
-    "mean": 0.098877,
-    "std": 0.022388,
+    "mean": 0.099935,
+    "std": 0.022835,
     "min": 0.039988,
-    "max": 0.158955,
-    "median": 0.098955,
-    "count": 653,
+    "max": 0.164126,
+    "median": 0.099042,
+    "count": 766,
     "outliers_removed": 21
   },
   "flight_time": {
-    "mean": 0.019902,
-    "std": 0.068729,
+    "mean": 0.020056,
+    "std": 0.068646,
     "min": -0.138978,
     "max": 0.240263,
-    "median": 0.000753,
-    "count": 751,
+    "median": 0.000792,
+    "count": 750,
     "outliers_removed": 25
   },
   "iki": {
-    "mean": 0.120706,
-    "std": 0.059381,
+    "mean": 0.120861,
+    "std": 0.059269,
     "min": 0.000259,
     "max": 0.303867,
-    "median": 0.109021,
-    "count": 753,
+    "median": 0.109022,
+    "count": 752,
     "outliers_removed": 35
   },
   "typing_speed": {
@@ -37,19 +37,19 @@
   },
   "error_rate": 0.0811,
   "avg_burst_len": 5.1964,
-  "shift_ratio": 0.0236,
+  "shift_ratio": 0.022,
   "special_keys": {
     "shift_left": {
       "dwell": {
-        "mean": 0.206522,
-        "std": 0.029906,
+        "mean": 0.206571,
+        "std": 0.027975,
         "min": 0.166044,
         "max": 0.256019,
-        "median": 0.195018,
-        "count": 8,
+        "median": 0.199017,
+        "count": 9,
         "outliers_removed": 1
       },
-      "count": 11
+      "count": 10
     },
     "shift_right": {
       "dwell": {
@@ -113,15 +113,15 @@
     },
     "alt_right": {
       "dwell": {
-        "mean": 0,
-        "std": 0,
-        "min": 0,
-        "max": 0,
-        "median": 0,
-        "count": 0,
+        "mean": 0.097844,
+        "std": 0.0,
+        "min": 0.097844,
+        "max": 0.097844,
+        "median": 0.097844,
+        "count": 1,
         "outliers_removed": 0
       },
-      "count": 0
+      "count": 1
     }
   },
   "top_keys": {

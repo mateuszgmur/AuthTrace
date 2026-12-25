@@ -11,8 +11,7 @@ są identyczne (poza poprawką mapowania Key.alt_gr, patrz config.SPECIAL_KEYS).
 """
 
 import statistics
-from bisect import bisect_right
-from collections import Counter, deque
+from collections import Counter
 
 from authtrace import config as C
 
@@ -64,56 +63,46 @@ def is_char_key(key_str: str) -> bool:
 
 
 # ---------------------------------------------------------------- dopasowania
-def _dwell_per_press(presses: list, releases: list) -> list:
+def pair_events(events: list) -> list:
     """
-    Dla każdego press zwraca czas trzymania (release - press) albo None.
-    Parowanie FIFO per klawisz: n-ty press klawisza X z n-tym release klawisza X
-    (dokładnie tak jak w poprzedniej wersji, liczone raz zamiast dwa razy).
+    Łączy każde naciśnięcie z JEGO puszczeniem. Zwraca listę w kolejności press:
+    {"key": str, "t": float, "release": float | None}
+
+    • Autopowtórzenie: kolejny press wciąż wciśniętego klawisza, przed którym nie
+      było press innego klawisza i nie minęło REPEAT_GAP_MAX — pomijany.
+    • Zgubiony release: press wciśniętego klawisza, który nie spełnia powyższego,
+      to nowe naciśnięcie; stare zostaje z release=None i nie przesuwa kolejnych par.
+    • Release bez press jest ignorowany.
     """
-    queues: dict = {}
-    for e in releases:
-        queues.setdefault(e["key"], deque()).append(e["t"])
-    out = []
-    for e in presses:
-        q = queues.get(e["key"])
-        out.append(q.popleft() - e["t"] if q else None)
-    return out
-
-
-def _release_after_lookup(releases: list):
-    """
-    Zwraca funkcję f(key, t) -> czas PIERWSZEGO release klawisza `key` po chwili `t`.
-    Zastępuje wcześniejsze przeszukiwanie całej listy releases dla każdego press
-    (O(n²), liczone dwa razy) wyszukiwaniem binarnym (O(n log n)). Wynik ten sam:
-    min(t_rel > t) == pierwszy element posortowanej listy większy od t.
-    """
-    by_key: dict = {}
-    for e in releases:
-        by_key.setdefault(e["key"], []).append(e["t"])
-    for times in by_key.values():
-        times.sort()
-
-    def first_after(key: str, t: float):
-        times = by_key.get(key)
-        if not times:
-            return None
-        i = bisect_right(times, t)
-        return times[i] if i < len(times) else None
-
-    return first_after
+    strokes = []
+    down = {}            # klawisz -> (naciśnięcie, czas ostatniego press/powtórzenia)
+    last_key = None      # klawisz ostatniego press
+    for e in events:
+        key, t = e["key"], e["t"]
+        if e["event"] == "release":
+            if key in down:
+                down.pop(key)[0]["release"] = t
+            continue
+        if key in down and key == last_key and t - down[key][1] <= C.REPEAT_GAP_MAX:
+            down[key] = (down[key][0], t)
+            continue
+        stroke = {"key": key, "t": t, "release": None}
+        strokes.append(stroke)
+        down[key] = (stroke, t)
+        last_key = key
+    return strokes
 
 
 # ---------------------------------------------------------------- główna funkcja
 def extract_features(events: list) -> dict:
-    presses = [e for e in events if e["event"] == "press"]
-    releases = [e for e in events if e["event"] == "release"]
-    release_after = _release_after_lookup(releases)
+    presses = pair_events(events)
 
     # ---- Dwell time: globalny i dla klawiszy specjalnych (jedno przejście) ----
     dwell_times = []
     special_dwell = {name: [] for name in C.SPECIAL_KEYS.values()}
     special_count = {name: 0 for name in C.SPECIAL_KEYS.values()}
-    for e, dt in zip(presses, _dwell_per_press(presses, releases)):
+    for e in presses:
+        dt = e["release"] - e["t"] if e["release"] is not None else None
         ok = dt is not None and 0 < dt < C.DWELL_MAX
         if ok:
             dwell_times.append(dt)
@@ -132,7 +121,7 @@ def extract_features(events: list) -> dict:
     flight_times, iki = [], []
     bigrams: dict = {}
     for prev, cur in zip(presses, presses[1:]):
-        rel = release_after(prev["key"], prev["t"])   # puszczenie poprzedniego klawisza
+        rel = prev["release"]                          # puszczenie poprzedniego klawisza
         kk = cur["t"] - prev["t"]                      # press -> press
         rk = cur["t"] - rel if rel is not None else None  # release -> press
 

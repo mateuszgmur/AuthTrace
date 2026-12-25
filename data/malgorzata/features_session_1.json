@@ -1,42 +1,42 @@
 {
   "meta": {
-    "total_keystrokes": 1731,
-    "total_chars": 1234,
+    "total_keystrokes": 1727,
+    "total_chars": 1230,
     "session_duration": 386.686
   },
   "dwell_time": {
-    "mean": 0.114765,
-    "std": 0.026395,
-    "min": 0.042551,
-    "max": 0.191427,
-    "median": 0.11078,
-    "count": 1170,
-    "outliers_removed": 43
+    "mean": 0.115595,
+    "std": 0.025466,
+    "min": 0.04298,
+    "max": 0.189743,
+    "median": 0.112642,
+    "count": 1585,
+    "outliers_removed": 47
   },
   "flight_time": {
-    "mean": 0.047034,
-    "std": 0.094339,
+    "mean": 0.047309,
+    "std": 0.094232,
     "min": -0.184309,
     "max": 0.312587,
-    "median": 0.036644,
-    "count": 1498,
-    "outliers_removed": 130
+    "median": 0.03695,
+    "count": 1495,
+    "outliers_removed": 129
   },
   "iki": {
-    "mean": 0.16108,
-    "std": 0.086318,
-    "min": 0.000428,
+    "mean": 0.161485,
+    "std": 0.08605,
+    "min": 0.000529,
     "max": 0.415232,
-    "median": 0.152233,
-    "count": 1593,
+    "median": 0.152309,
+    "count": 1589,
     "outliers_removed": 134
   },
   "typing_speed": {
-    "wpm": 41.19,
-    "cps": 3.4323
+    "wpm": 41.05,
+    "cps": 3.4212
   },
-  "error_rate": 0.0429,
-  "avg_burst_len": 3.6186,
+  "error_rate": 0.0431,
+  "avg_burst_len": 3.6,
   "shift_ratio": 0.0024,
   "special_keys": {
     "shift_left": {
@@ -113,15 +113,15 @@
     },
     "alt_right": {
       "dwell": {
-        "mean": 0,
-        "std": 0,
-        "min": 0,
-        "max": 0,
-        "median": 0,
-        "count": 0,
-        "outliers_removed": 0
+        "mean": 0.140314,
+        "std": 0.03612,
+        "min": 0.03754,
+        "max": 0.220286,
+        "median": 0.143824,
+        "count": 91,
+        "outliers_removed": 5
       },
-      "count": 0
+      "count": 96
     }
   },
   "top_keys": {
@@ -825,7 +825,7 @@
       "kk_outliers": 1,
       "rk_mean": 0.06078,
       "rk_count": 10,
-      "rk_outliers": 2
+      "rk_outliers": 1
     },
     "'y'|Key.space": {
       "kk_mean": 0.121522,
@@ -841,14 +841,6 @@
       "kk_outliers": 0,
       "rk_mean": -0.104987,
       "rk_count": 4,
-      "rk_outliers": 0
-    },
-    "'ś'|'ś'": {
-      "kk_mean": 0.000536,
-      "kk_count": 4,
-      "kk_outliers": 0,
-      "rk_mean": -0.089918,
-      "rk_count": 3,
       "rk_outliers": 0
     },
     "'c'|'i'": {

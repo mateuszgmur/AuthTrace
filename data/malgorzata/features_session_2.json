@@ -1,42 +1,42 @@
 {
   "meta": {
-    "total_keystrokes": 1835,
-    "total_chars": 1279,
+    "total_keystrokes": 1827,
+    "total_chars": 1276,
     "session_duration": 346.114
   },
   "dwell_time": {
-    "mean": 0.10764,
-    "std": 0.023114,
+    "mean": 0.106674,
+    "std": 0.022653,
     "min": 0.046831,
-    "max": 0.171317,
-    "median": 0.105849,
-    "count": 1100,
-    "outliers_removed": 67
+    "max": 0.16827,
+    "median": 0.105643,
+    "count": 1673,
+    "outliers_removed": 64
   },
   "flight_time": {
-    "mean": 0.044479,
-    "std": 0.084778,
+    "mean": 0.044976,
+    "std": 0.084844,
     "min": -0.167124,
-    "max": 0.278793,
-    "median": 0.03996,
-    "count": 1595,
-    "outliers_removed": 146
+    "max": 0.286955,
+    "median": 0.040783,
+    "count": 1591,
+    "outliers_removed": 144
   },
   "iki": {
-    "mean": 0.150765,
-    "std": 0.080024,
-    "min": 0.000329,
+    "mean": 0.151318,
+    "std": 0.079745,
+    "min": 0.000539,
     "max": 0.384825,
-    "median": 0.147626,
-    "count": 1696,
+    "median": 0.148032,
+    "count": 1688,
     "outliers_removed": 138
   },
   "typing_speed": {
-    "wpm": 45.28,
-    "cps": 3.7733
+    "wpm": 45.17,
+    "cps": 3.7644
   },
-  "error_rate": 0.0766,
-  "avg_burst_len": 3.8018,
+  "error_rate": 0.0729,
+  "avg_burst_len": 3.7832,
   "shift_ratio": 0.0016,
   "special_keys": {
     "shift_left": {
@@ -89,15 +89,15 @@
     },
     "backspace": {
       "dwell": {
-        "mean": 0.360138,
-        "std": 0.369638,
-        "min": 0.066444,
-        "max": 0.942482,
-        "median": 0.094528,
-        "count": 9,
-        "outliers_removed": 0
+        "mean": 0.083487,
+        "std": 0.014916,
+        "min": 0.050348,
+        "max": 0.119505,
+        "median": 0.085253,
+        "count": 89,
+        "outliers_removed": 4
       },
-      "count": 98
+      "count": 93
     },
     "alt_left": {
       "dwell": {
@@ -113,15 +113,15 @@
     },
     "alt_right": {
       "dwell": {
-        "mean": 0,
-        "std": 0,
-        "min": 0,
-        "max": 0,
-        "median": 0,
-        "count": 0,
-        "outliers_removed": 0
+        "mean": 0.124927,
+        "std": 0.034055,
+        "min": 0.056176,
+        "max": 0.209381,
+        "median": 0.121602,
+        "count": 91,
+        "outliers_removed": 4
       },
-      "count": 0
+      "count": 95
     }
   },
   "top_keys": {
@@ -129,10 +129,10 @@
     "'a'": 114,
     "'i'": 107,
     "'o'": 106,
-    "Key.backspace": 98,
     "Key.ctrl_l": 95,
     "Key.alt_gr": 95,
     "'r'": 94,
+    "Key.backspace": 93,
     "'z'": 81,
     "'e'": 76,
     "'k'": 62,
@@ -404,12 +404,12 @@
       "rk_outliers": 0
     },
     "Key.backspace|Key.backspace": {
-      "kk_mean": 0.147835,
-      "kk_count": 32,
-      "kk_outliers": 8,
+      "kk_mean": 0.147655,
+      "kk_count": 31,
+      "kk_outliers": 4,
       "rk_mean": 0.074615,
       "rk_count": 31,
-      "rk_outliers": 9
+      "rk_outliers": 4
     },
     "Key.backspace|'o'": {
       "kk_mean": 0.479232,
@@ -969,7 +969,7 @@
       "kk_outliers": 0,
       "rk_mean": 0.032778,
       "rk_count": 15,
-      "rk_outliers": 1
+      "rk_outliers": 0
     },
     "'y'|Key.space": {
       "kk_mean": 0.124561,
