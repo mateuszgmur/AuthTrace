@@ -1,8 +1,15 @@
 from pathlib import Path
 
-# Ścieżka liczona od katalogu pakietu (wcześniej "texts1.txt" względem CWD —
-# działało tylko przy uruchomieniu z katalogu typeracer/).
-TEXTS_FILE = Path(__file__).resolve().parent / "texts1.txt"
+# Pliki z tekstami (akapity oddzielone pustą linią). Ścieżki liczone od katalogu pakietu.
+# Działało tylko przy uruchomieniu z katalogu typeracer/).
+_DIR = Path(__file__).resolve().parent
+TEXT_FILES = [_DIR / "texts.txt"]
+
+# Kategoria wynika z liczby znaków tekstu:
+SHORT_MAX = 300                  # krótki:  do 300 znaków
+MEDIUM_MAX = 600                 # średni:  301–600, długi: powyżej
+TEXT_LENGTHS = {"short": "Krótki", "medium": "Średni", "long": "Długi"}
+DEFAULT_LENGTH = "medium"
 
 # True  -> każdy przepisany do końca tekst = osobna sesja collectora (zapis automatyczny),
 #          przerwany tekst ("Nowy tekst"/"Powtórz" w trakcie) jest odrzucany.

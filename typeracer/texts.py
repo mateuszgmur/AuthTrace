@@ -12,18 +12,15 @@ DEFAULT_TEXTS = [
     "Woda w gorskim potoku byla tak zimna i czysta, ze widac bylo kazdy kamien na samym dnie.",
 ]
 
-def load_texts(path=config.TEXTS_FILE):
-    
-    if not os.path.exists(path):
-        return DEFAULT_TEXTS
- 
-    # czyta teksty z pliku
+def _read_paragraphs(path):
     # każdy tekst oddziela pusta linia
+    if not path.exists():
+        return []
     texts = []
     akapit = []                           # linie biezacego akapitu
     with open(path, encoding="utf-8") as f:
         for line in f:
-            line = line.strip()           # usuwa spacje i znak konca linii (tez \r z Windows)
+            line = line.strip()           # usuwa spacje i znak konca linii (tez \\r z Windows)
             if line:                      # linia z trescia -> dokleja do akapitu
                 akapit.append(line)
             elif akapit:                  # pusta linia konczy akapit
@@ -31,12 +28,26 @@ def load_texts(path=config.TEXTS_FILE):
                 akapit = []
     if akapit:                            # ostatni akapit (gdy plik nie konczy sie pusta linia)
         texts.append(" ".join(akapit))
- 
-    return texts if texts else DEFAULT_TEXTS
- 
-TEXTS = load_texts()
- 
+    return texts
 
-def random_text():
-    # losowy tekst z listy
-    return random.choice(TEXTS)
+
+def load_texts(paths=config.TEXT_FILES):
+    texts = [t for p in paths for t in _read_paragraphs(p)]
+    return texts or DEFAULT_TEXTS
+
+
+def length_of(text):
+    if len(text) <= config.SHORT_MAX:
+        return "short"
+    if len(text) <= config.MEDIUM_MAX:
+        return "medium"
+    return "long"
+
+
+TEXTS = load_texts()
+
+
+def random_text(length=None, exclude=None):
+    """Losowy tekst z kategorii; `exclude` zapobiega wylosowaniu tego samego drugi raz z rzędu."""
+    pool = [t for t in TEXTS if length is None or length_of(t) == length] or TEXTS
+    return random.choice([t for t in pool if t != exclude] or pool)

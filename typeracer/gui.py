@@ -35,7 +35,8 @@ class TypeRacerApp:
         self.profile = None          # nazwa aktywnego profilu
         self.session = None          # CollectorSession aktywnego profilu
         self._finishing = False      # chwila po ostatnim znaku: czekamy na release klawisza
-        self.test = TypingTest(texts.random_text())
+        self.length = tk.StringVar(master=root, value=config.DEFAULT_LENGTH)
+        self.test = TypingTest(texts.random_text(self.length.get()))
 
         self._build_ui()
         self._load_text()
@@ -61,6 +62,12 @@ class TypeRacerApp:
         self.rec_dot.pack(side="left")
         self.session_label = tk.Label(bar, text="brak sesji", fg="#555")
         self.session_label.pack(side="left", padx=5)
+
+        # wybór długości tekstu (takefocus=0: spacja przy pisaniu nie przełączy opcji)
+        for key, label in reversed(list(config.TEXT_LENGTHS.items())):
+            tk.Radiobutton(bar, text=label, value=key, variable=self.length,
+                           command=self._new_text, takefocus=0).pack(side="right")
+        tk.Label(bar, text="Długość:").pack(side="right")
 
         c = config.COLORS
         self.text_widget = tk.Text(self.root, wrap="word", height=6,
@@ -188,7 +195,7 @@ class TypeRacerApp:
 
     # --------------------------------------------------------- STEROWANIE TESTEM
     def _new_text(self):
-        self.test.reset(texts.random_text())
+        self.test.reset(texts.random_text(self.length.get(), exclude=self.test.target))
         self._load_text()
 
     def _restart(self):
@@ -242,6 +249,7 @@ class TypeRacerApp:
         pos = len(typed)                         # podkreślenie bieżącego znaku
         if pos < len(target):
             self.text_widget.tag_add("current", f"1.0+{pos}c", f"1.0+{pos + 1}c")
+        self.text_widget.see(f"1.0+{pos}c")     # długi tekst przewija się za piszącym
 
     def _tick(self):
         if self.test.started and not self.test.finished:
