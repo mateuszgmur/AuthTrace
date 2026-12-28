@@ -12,6 +12,8 @@ rozrzutu właściciela. Im MNIEJSZY, tym bardziej pasuje. Próg wynika tylko z
 sesji właściciela: każda jest oceniana przez profil zbudowany bez niej.
 """
 
+import hashlib
+import json
 from collections import Counter, defaultdict
 
 import numpy as np
@@ -29,6 +31,12 @@ MARGIN = 1.15            # zapas progu nad najgorszą własną sesją
 MIN_SESSIONS = 5
 
 
+def fingerprint(events: list) -> str:
+    """Identyfikator nagrania, żeby verify.py poznał sesję użytą w treningu."""
+    data = json.dumps([[e["event"], e["key"], e["t"]] for e in events])
+    return hashlib.sha256(data.encode("utf-8")).hexdigest()
+
+
 def session_timings(events: list) -> dict:
     """{"dwell": {klawisz: [s]}, "kk": {para: [s]}, "rk": {para: [s]}}"""
     out = {kind: defaultdict(list) for kind in ("dwell", "kk", "rk")}
@@ -44,6 +52,7 @@ def session_timings(events: list) -> dict:
         out["kk"][pair].append(gap)
         if a["release"] is not None:
             out["rk"][pair].append(b["t"] - a["release"])
+    out["id"] = fingerprint(events)
     return out
 
 
@@ -79,6 +88,11 @@ def build_profile(sessions: list) -> dict:
             "center": center, "spread": spread}
 
 
+def matched_features(profile: dict, session: dict) -> int:
+    """Ile cech profilu da się porównać z tą sesją."""
+    return int((~np.isnan(_vector(session, profile["names"]))).sum())
+
+
 def score(profile: dict, session: dict) -> float:
     x = _vector(session, profile["names"])
     z = np.abs(x - profile["center"]) / profile["spread"]
@@ -101,6 +115,7 @@ def train(sessions: list) -> dict:
     own = leave_one_out(sessions)
     profile["threshold"] = MARGIN * max(own)
     profile["own_scores"] = own
+    profile["trained_on"] = {s["id"] for s in sessions}
     return profile
 
 

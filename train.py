@@ -3,7 +3,8 @@ Uruchom: python train.py --user mateusz
 
 Buduje profil z plików data/<user>/raw_session_N.json i zapisuje go w
 models/<user>/model.pkl. Wynik dla właściciela liczony jest na sesjach, których
-profil nie widział; obcy to pozostałe profile z data/ (bez katalogów *_old).
+profil nie widział; obcy to pozostałe profile z data/ (bez katalogów *_old
+i *_test — te drugie to nagrania do sprawdzania przez verify.py).
 """
 
 import argparse
@@ -54,7 +55,7 @@ def main():
 
     print("\n🕵️  Inne osoby:")
     for other in ProfileStore().names():
-        if other.endswith("_old") or base_name(other) == base_name(args.user):
+        if other.endswith(("_old", "_test")) or base_name(other) == base_name(args.user):
             continue
         scores = [model.score(profile, s) for _, s in load_sessions(other)]
         if scores:

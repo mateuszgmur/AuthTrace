@@ -1,6 +1,6 @@
 # AuthTrace: dokumentacja zmian
 
-Stan na 28.12.2026. Dwie części: (A) naprawa parowania klawiszy, (B) nowy model.
+Stan na 28.12.2026. Trzy części: (A) naprawa parowania klawiszy, (B) nowy model, (C) `verify.py`.
 
 ## 1. Lista zmienionych plików
 
@@ -14,6 +14,9 @@ Stan na 28.12.2026. Dwie części: (A) naprawa parowania klawiszy, (B) nowy mode
 | B | `train.py` | napisany od nowa | niezacommitowany |
 | B | `authtrace/model.py` | nowy | niezacommitowany |
 | B | `tests/test_model.py` | nowy | niezacommitowany |
+| C | `verify.py` | nowy | niezacommitowany |
+| C | `tests/test_verify.py` | nowy | niezacommitowany |
+| C | `authtrace/model.py`, `train.py` | małe dodatki | niezacommitowany |
 
 W `git status` widać też zmienione `models/mateusz/*.pkl`. To wynik uruchomienia treningu, nie zmiana w kodzie.
 
@@ -110,9 +113,29 @@ Przykład dla jednej cechy: zwykle trzymasz "a" 100 ms, rozrzut 8 ms. W sesji wy
 | Zapis | `model.pkl` + `scaler.pkl` | tylko `model.pkl` (nowy format) |
 
 ### `tests/test_model.py`
-4 testy na sztucznych danych: właściciel przyjęty, inny rytm odrzucony, za mało sesji daje błąd, brak wspólnych cech daje odrzucenie. Wszystkie 17 testów projektu przechodzi.
+4 testy na sztucznych danych: właściciel przyjęty, inny rytm odrzucony, za mało sesji daje błąd, brak wspólnych cech daje odrzucenie. Po części C wszystkie 22 testy projektu przechodzą.
 
 ---
+
+## C. `verify.py`
+
+Sprawdza, czy nagranie pasuje do profilu. Niczego nie uczy i nie zmienia.
+
+```
+python verify.py --user mateusz --file data/mateusz_test/raw_session_1.json
+```
+
+- `--user`: za kogo ktoś się podaje. `--file`: jego nagranie (można podać kilka lub użyć `*`).
+- Wynik: score, próg, PRZYJĘTY lub ODRZUCONY.
+- Ostrzega, gdy nagranie było w treningu albo ma mniej niż 300 naciśnięć.
+- Kod wyjścia: 0 przyjęte, 1 odrzucone, 2 błąd.
+
+Dodatki w innych plikach:
+- `model.py`: identyfikator nagrania (`fingerprint`), lista sesji treningowych w profilu i `matched_features`.
+- `train.py`: katalogi `*_test` nie są traktowane jako "inne osoby".
+- `tests/test_verify.py`: 5 testów.
+
+**Nagrania testowe** zapisuj pod profilem z końcówką `_test` (np. `mateusz_test`, `gosc_test`). Wtedy nie trafią do treningu właściciela.
 
 ## 2. Wyniki
 
@@ -139,7 +162,7 @@ To jak uczeń, który dobiera sposób nauki, znając pytania z egzaminu: dobra o
 
 **Rozróżnianie osób było dobre już wcześniej.** Stare 14 cech też prawie zawsze dawało obcym gorszy wynik niż właścicielowi. Zysk widać głównie w decyzji (próg), a te dane nie dowodzą, że nowe cechy rozróżniają lepiej. Osoby piszą też na różnym sprzęcie, co może ułatwiać rozróżnienie.
 
-**Jak uzyskać uczciwy wynik:** niczego nie zmieniać w parametrach, nagrać nowe sesje i ocenić je zapisanym profilem **przed** ponownym treningiem. Potrzebny jest do tego mały skrypt (`verify.py`), którego jeszcze nie ma.
+**Jak uzyskać uczciwy wynik:** niczego nie zmieniać w parametrach, nagrać nowe sesje i ocenić je zapisanym profilem **przed** ponownym treningiem. Służy do tego `verify.py` (część C).
 
 ## 4. Jak używać
 
@@ -156,10 +179,10 @@ Po zmianie `train.py` trzeba wytrenować wszystkie profile od nowa, bo stare `mo
 ```
 git checkout -- train.py models/
 ```
-oraz usunięcie `authtrace/model.py` i `tests/test_model.py`.
+oraz usunięcie `authtrace/model.py`, `verify.py`, `tests/test_model.py` i `tests/test_verify.py`.
 
 ## 5. Co zostało do zrobienia
-- `verify.py`.
+- Sprawdzanie na żywo w `verify.py` (teraz tylko zapisane nagrania).
 - Więcej sesji od maksa i małgorzaty, w różne dni.
 - `README.md` i `Modele.md` nadal opisują One-Class SVM.
 - `scaler.pkl` nie są już używane.
