@@ -1,115 +1,71 @@
 """
 Uruchom: python train.py --user mateusz
+
+Buduje profil z plików data/<user>/raw_session_N.json i zapisuje go w
+models/<user>/model.pkl. Wynik dla właściciela liczony jest na sesjach, których
+profil nie widział; obcy to pozostałe profile z data/ (bez katalogów *_old).
 """
 
+import argparse
 import json
 import sys
-import argparse
-import numpy as np
-from sklearn.svm import OneClassSVM
-from sklearn.preprocessing import StandardScaler
+
 import joblib
 
+from authtrace import model
 from authtrace.config import DATA_DIR, MODELS_DIR
 from authtrace.profiles import ProfileStore
 
-# Zamiana features JSON -> wektor liczb dla ML
-def features_to_vector(f: dict) -> list:
-    #waga 3.0
-    wpm              = f["typing_speed"]["wpm"]          * 3.0
-    iki_median       = f["iki"]["median"]                * 3.0
-    flight_median    = f["flight_time"]["median"]        * 3.0
 
-    #waga 2.0
-    dwell_mean       = f["dwell_time"]["mean"]           * 2.0
-    dwell_std        = f["dwell_time"]["std"]            * 2.0
-    iki_std          = f["iki"]["std"]                   * 2.0
-    flight_std       = f["flight_time"]["std"]           * 2.0
-
-    #waga 1.0
-    dwell_median     = f["dwell_time"]["median"]         * 1.0
-    iki_mean         = f["iki"]["mean"]                  * 1.0
-    cps              = f["typing_speed"]["cps"]          * 1.0
-    error_rate       = f["error_rate"]                   * 1.0
-    avg_burst_len    = f["avg_burst_len"]                * 1.0
-    shift_ratio      = f["shift_ratio"]                  * 1.0
-    flight_mean      = f["flight_time"]["mean"]          * 1.0
-
-    return [
-        wpm, iki_median, flight_median,       # kluczowe
-        dwell_mean, dwell_std,                # ważne
-        iki_std, flight_std,                  # ważne
-        dwell_median, iki_mean, cps,          # uzupełniające
-        error_rate, avg_burst_len,            # uzupełniające
-        shift_ratio, flight_mean,             # uzupełniające
-    ]
-
-#ladowanie wszystkich sesji użytkownika
-def load_sessions(user: str) -> np.ndarray:
-    data_dir = DATA_DIR / user
-    vectors = []
-
-    # sortowanie numeryczne (1, 2, ..., 10), a nie alfabetyczne (1, 10, 2)
-    session_files = [data_dir / f"features_session_{i}.json" for i in ProfileStore().session_ids(user)]
-
-    if not session_files:
-        print(f"❌ Brak plików sesji w {data_dir}")
-        sys.exit(1)
-
-    for path in session_files:
+def load_sessions(user: str) -> list:
+    """[(numer sesji, czasy)] z plików raw — numerycznie posortowane."""
+    paths = sorted((DATA_DIR / user).glob("raw_session_*.json"),
+                   key=lambda p: int(p.stem.rsplit("_", 1)[1]))
+    out = []
+    for path in paths:
         with open(path, encoding="utf-8") as f:
-            features = json.load(f)
-        vec = features_to_vector(features)
-        vectors.append(vec)
-        print(f"   ✅ Załadowano: {path.name}")
+            out.append((int(path.stem.rsplit("_", 1)[1]), model.session_timings(json.load(f))))
+    return out
 
-    return np.array(vectors)
 
-#trening
+def base_name(user: str) -> str:
+    return user.removesuffix("_old")
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--user", default="default", help="Nazwa użytkownika")
+    parser.add_argument("--user", required=True, help="Nazwa użytkownika")
     args = parser.parse_args()
 
-    print(f"\n🧠 Trening modelu dla: {args.user}")
-    print("─" * 40)
+    loaded = load_sessions(args.user)
+    try:
+        profile = model.train([s for _, s in loaded])
+    except ValueError as e:
+        print(f"❌ {e}")
+        sys.exit(1)
 
-    X = load_sessions(args.user)
-    print(f"\n📊 Załadowano {len(X)} sesji, {X.shape[1]} cech każda")
+    threshold = profile["threshold"]
+    own = profile["own_scores"]
+    print(f"\n🧠 Profil: {args.user} | sesji: {len(loaded)} | cech: {len(profile['names'])}")
+    print(f"   Próg: {threshold:.2f}  (score <= próg = TY; im mniejszy score, tym lepiej)")
+    ok = sum(s <= threshold for s in own)
+    print(f"\n📈 Własne sesje (każda niewidziana przez profil): {ok}/{len(own)}")
+    print(f"   score: {min(own):.2f} – {max(own):.2f}")
 
-    #normalizacja — każda cecha przeskalowana do podobnego zakresu
-    scaler = StandardScaler()
-    X_scaled = scaler.fit_transform(X)
+    print("\n🕵️  Inne osoby:")
+    for other in ProfileStore().names():
+        if other.endswith("_old") or base_name(other) == base_name(args.user):
+            continue
+        scores = [model.score(profile, s) for _, s in load_sessions(other)]
+        if scores:
+            wrong = sum(s <= threshold for s in scores)
+            print(f"   {other:<12} wpuszczone {wrong}/{len(scores)} | najbliższy score {min(scores):.2f}")
 
-    # One-Class SVM — uczy się jak TY piszesz
-    # nu = ile % sesji może być "anomalią" (0.1 = 10% tolerancji)
-    model = OneClassSVM(kernel="rbf", nu=0.1, gamma="scale")
-    model.fit(X_scaled)
-
-    # Sprawdź jak model ocenia Twoje własne sesje
-    scores = model.decision_function(X_scaled)
-    predictions = model.predict(X_scaled)
-    correct = np.sum(predictions == 1)
-
-    print(f"\n📈 Wyniki na danych treningowych:")
-    print(f"   Sesji rozpoznanych jako TY: {correct}/{len(X)}")
-    print(f"   Score min: {scores.min():.4f}")
-    print(f"   Score max: {scores.max():.4f}")
-    print(f"   Score avg: {scores.mean():.4f}")
-
-    if correct < len(X) * 0.7:
-        print("\n⚠️  Model rozpoznaje mniej niż 70% Twoich sesji.")
-        print("   Zbierz więcej sesji lub zmień nu na 0.2")
-
-    # Zapis modelu i skalera
     model_dir = MODELS_DIR / args.user
     model_dir.mkdir(parents=True, exist_ok=True)
+    joblib.dump(profile, model_dir / "model.pkl")
+    print(f"\n✅ Profil zapisany w: {model_dir / 'model.pkl'}")
 
-    joblib.dump(model,  model_dir / "model.pkl")
-    joblib.dump(scaler, model_dir / "scaler.pkl")
-
-    print(f"\n✅ Model zapisany w: {model_dir}/")
-    print(f"   Teraz uruchom: python verify.py --user {args.user}")
 
 if __name__ == "__main__":
     main()
