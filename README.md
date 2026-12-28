@@ -66,3 +66,17 @@ Uruchamia się go za pomocą komendy:
 Wytrenowany model oraz scaler są zapisywane do katalogu `models/nazwa_użytkownika`.
 
 ![TypeRacer](image.png)
+
+## Verify.py
+
+Verify.py odpowiada za weryfikację nagranych sesji z wybranym już istniejącym profilem
+
+1. Ładuje profil wskazanego użytkownika z 'models/nazwa_użytkownika/model.pkl'
+2. Wczytuje jedno lub kilka nagrań 'raw_session_N.json'
+3. Wyciąga z nich czasy trzymania klawiszy i czasy przejść między parami klawiszy
+4. Liczy score, czyli odległość nagrania od profilu
+5. Porównuje score z progiem i wypisuje wynik: PRZYJĘTY lub ODRZUCONY
+
+Uruchamia się go za pomocą komendy:
+
+	python verify.py --user nazwa_użytkownika --file data/nazwa_test/raw_session_1.json
