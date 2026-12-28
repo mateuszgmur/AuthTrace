@@ -3,6 +3,7 @@
 import tempfile
 import unittest
 from types import SimpleNamespace
+from unittest import mock
 
 from authtrace.backends import PynputBackend
 from authtrace.features import extract_features
@@ -47,7 +48,8 @@ class TestPairing(unittest.TestCase):
         self.assertEqual(f["meta"]["total_keystrokes"], 7)
         self.assert_dwell(f, 6, 0.1, 0.1)
 
-    def test_pynput_ignores_autorepeat(self):
+    @mock.patch("platform.system", return_value="Windows")
+    def test_pynput_ignores_autorepeat(self, _):
         seen = []
         backend = PynputBackend(lambda k, t: seen.append("press"),
                                 lambda k, t: seen.append("release"))
@@ -58,6 +60,16 @@ class TestPairing(unittest.TestCase):
         backend._press(key)
         backend._release(key)
         self.assertEqual(seen, ["press", "release"] * 2)
+
+    @mock.patch("platform.system", return_value="Linux")
+    def test_x11_changed_vk_does_not_block_key(self, _):
+        seen = []
+        backend = PynputBackend(lambda k, t: seen.append("press"),
+                                lambda k, t: seen.append("release"))
+        for _ in range(3):
+            backend._press(SimpleNamespace(vk=65))     # "A"
+            backend._release(SimpleNamespace(vk=97))   # Shift puszczony wcześniej: "a"
+        self.assertEqual(seen.count("press"), 3)
 
     def test_release_during_pause_is_recorded(self):
         with tempfile.TemporaryDirectory() as tmp:

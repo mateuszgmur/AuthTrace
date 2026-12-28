@@ -40,9 +40,11 @@ Przyczyny: autopowtarzanie (kilka `press`, jeden `release`), inna nazwa klawisza
 - **`features.py`:** usunięte `_dwell_per_press` i `_release_after_lookup`. Nowa funkcja `pair_events()` łączy `release` z aktualnie wciśniętym klawiszem. Brak `release` psuje tylko to jedno naciśnięcie.
 - **`features.py`:** powtórny `press` jest pomijany, gdy klawisz jest nadal wciśnięty, nie było innego `press` i minęło najwyżej 1,1 s.
 - **`config.py`:** `REPEAT_GAP_MAX = 1.1`.
-- **`backends.py`:** pynput nie przekazuje autopowtórzeń.
+- **`backends.py`:** pynput nie przekazuje autopowtórzeń (poza Linuksem). Na X11 kod klawisza zależy od Shift/AltGr, więc filtr gubiłby naciśnięcia; tam powtórzenia odsiewa `pair_events()`.
 - **`session.py`:** w pauzie zapisywane jest puszczenie klawisza, którego `press` już zapisano.
-- **`test_pairing.py`:** 4 testy. Na starym kodzie nie przechodziły.
+- **`test_pairing.py`:** 5 testów (4 na parowanie, 1 na przypadek X11).
+
+**Linux:** nagrywaj przez `python3 main.py --backend evdev`. Z pynput na X11 brakuje czasu trzymania, gdy Shift lub AltGr puścisz przed literą.
 
 ### Efekt
 Naciśnięcia bez poprawnego czasu trzymania (poniżej 2 s), na danych z 25.12:
@@ -113,7 +115,7 @@ Przykład dla jednej cechy: zwykle trzymasz "a" 100 ms, rozrzut 8 ms. W sesji wy
 | Zapis | `model.pkl` + `scaler.pkl` | tylko `model.pkl` (nowy format) |
 
 ### `tests/test_model.py`
-4 testy na sztucznych danych: właściciel przyjęty, inny rytm odrzucony, za mało sesji daje błąd, brak wspólnych cech daje odrzucenie. Po części C wszystkie 22 testy projektu przechodzą.
+4 testy na sztucznych danych: właściciel przyjęty, inny rytm odrzucony, za mało sesji daje błąd, brak wspólnych cech daje odrzucenie. Wszystkie 23 testy projektu przechodzą.
 
 ---
 

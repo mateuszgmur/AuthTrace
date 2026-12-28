@@ -71,7 +71,11 @@ class PynputBackend:
         name = str(key)
         vk = _physical_id(key)
         if vk is not None:
-            if vk in self._held:      # autopowtórzenie przytrzymanego klawisza
+            # Autopowtórzenie przytrzymanego klawisza. Na Linuksie (X11) vk zależy od
+            # Shift/AltGr: release może mieć inne vk niż press, więc wpis by "utknął"
+            # i kolejne naciśnięcia ginęły. Tam nie filtrujemy — powtórzenia odsiewa
+            # pair_events().
+            if vk in self._held and platform.system() != "Linux":
                 return
             self._held[vk] = name
         self._on_press(name, t)
