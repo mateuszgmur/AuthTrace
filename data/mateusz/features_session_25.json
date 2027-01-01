@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "total_keystrokes": 544,
+    "total_chars": 379,
+    "session_duration": 61.766
+  },
+  "dwell_time": {
+    "mean": 0.102915,
+    "std": 0.024721,
+    "min": 0.039993,
+    "max": 0.173649,
+    "median": 0.100978,
+    "count": 529,
+    "outliers_removed": 15
+  },
+  "flight_time": {
+    "mean": 0.006992,
+    "std": 0.075366,
+    "min": -0.182835,
+    "max": 0.210879,
+    "median": -0.007146,
+    "count": 535,
+    "outliers_removed": 8
+  },
+  "iki": {
+    "mean": 0.10875,
+    "std": 0.064672,
+    "min": 0.000149,
+    "max": 0.295122,
+    "median": 0.100008,
+    "count": 534,
+    "outliers_removed": 9
+  },
+  "typing_speed": {
+    "wpm": 73.63,
+    "cps": 6.1361
+  },
+  "error_rate": 0.0897,
+  "avg_burst_len": 5.2381,
+  "shift_ratio": 0.0132,
+  "special_keys": {
+    "shift_left": {
+      "dwell": {
+        "mean": 0.175511,
+        "std": 0.04368,
+        "min": 0.114997,
+        "max": 0.207998,
+        "median": 0.189525,
+        "count": 4,
+        "outliers_removed": 0
+      },
+      "count": 4
+    },
+    "shift_right": {
+      "dwell": {
+        "mean": 0.173649,
+        "std": 0.0,
+        "min": 0.173649,
+        "max": 0.173649,
+        "median": 0.173649,
+        "count": 1,
+        "outliers_removed": 0
+      },
+      "count": 1
+    },
+    "space": {
+      "dwell": {
+        "mean": 0.110097,
+        "std": 0.01394,
+        "min": 0.075986,
+        "max": 0.139028,
+        "median": 0.110981,
+        "count": 54,
+        "outliers_removed": 3
+      },
+      "count": 57
+    },
+    "enter": {
+      "dwell": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "count": 0,
+        "outliers_removed": 0
+      },
+      "count": 0
+    },
+    "backspace": {
+      "dwell": {
+        "mean": 0.078667,
+        "std": 0.020822,
+        "min": 0.039993,
+        "max": 0.123013,
+        "median": 0.074963,
+        "count": 34,
+        "outliers_removed": 0
+      },
+      "count": 34
+    },
+    "alt_left": {
+      "dwell": {
+        "mean": 0,
+        "std": 0,
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "count": 0,
+        "outliers_removed": 0
+      },
+      "count": 0
+    },
+    "alt_right": {
+      "dwell": {
+        "mean": 0.104947,
+        "std": 0.021279,
+        "min": 0.048031,
+        "max": 0.143999,
+        "median": 0.104027,
+        "count": 30,
+        "outliers_removed": 4
+      },
+      "count": 34
+    }
+  },
+  "top_keys": {
+    "Key.space": 57,
+    "'a'": 47,
+    "Key.ctrl_l": 34,
+    "Key.alt_gr": 34,
+    "Key.backspace": 34,
+    "'i'": 33,
+    "'o'": 31,
+    "'n'": 23,
+    "'e'": 21,
+    "'k'": 15,
+    "'z'": 14,
+    "'t'": 14,
+    "'c'": 14,
+    "'w'": 13,
+    "'r'": 13,
+    "'ł'": 13,
+    "'d'": 12,
+    "'y'": 11,
+    "'s'": 10,
+    "'m'": 9
+  },
+  "bigram_stats": {
+    "'y'|Key.space": {
+      "kk_mean": 0.078087,
+      "kk_count": 6,
+      "kk_outliers": 0,
+      "rk_mean": -0.034769,
+      "rk_count": 6,
+      "rk_outliers": 0
+    },
+    "Key.space|'p'": {
+      "kk_mean": 0.115444,
+      "kk_count": 6,
+      "kk_outliers": 0,
+      "rk_mean": -0.006572,
+      "rk_count": 6,
+      "rk_outliers": 0
+    },
+    "'a'|Key.ctrl_l": {
+      "kk_mean": 0.079485,
+      "kk_count": 7,
+      "kk_outliers": 0,
+      "rk_mean": -0.054415,
+      "rk_count": 7,
+      "rk_outliers": 0
+    },
+    "Key.ctrl_l|Key.alt_gr": {
+      "kk_mean": 0.0002,
+      "kk_count": 32,
+      "kk_outliers": 2,
+      "rk_mean": -0.104729,
+      "rk_count": 30,
+      "rk_outliers": 3
+    },
+    "Key.alt_gr|'ł'": {
+      "kk_mean": 0.049429,
+      "kk_count": 12,
+      "kk_outliers": 0,
+      "rk_mean": -0.056433,
+      "rk_count": 12,
+      "rk_outliers": 0
+    },
+    "'m'|'i'": {
+      "kk_mean": 0.155494,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.09282,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'i'|'e'": {
+      "kk_mean": 0.055775,
+      "kk_count": 10,
+      "kk_outliers": 0,
+      "rk_mean": -0.040505,
+      "rk_count": 10,
+      "rk_outliers": 0
+    },
+    "'a'|'k'": {
+      "kk_mean": 0.085749,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": -0.048224,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "Key.backspace|Key.backspace": {
+      "kk_mean": 0.161,
+      "kk_count": 15,
+      "kk_outliers": 0,
+      "rk_mean": 0.09761,
+      "rk_count": 15,
+      "rk_outliers": 0
+    },
+    "Key.space|'o'": {
+      "kk_mean": 0.118594,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.022845,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'a'|Key.space": {
+      "kk_mean": 0.077197,
+      "kk_count": 10,
+      "kk_outliers": 0,
+      "rk_mean": -0.053883,
+      "rk_count": 10,
+      "rk_outliers": 0
+    },
+    "Key.space|'d'": {
+      "kk_mean": 0.144967,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.028487,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "Key.alt_gr|'ą'": {
+      "kk_mean": 0.082606,
+      "kk_count": 5,
+      "kk_outliers": 0,
+      "rk_mean": -0.106401,
+      "rk_count": 5,
+      "rk_outliers": 0
+    },
+    "Key.space|'w'": {
+      "kk_mean": 0.166103,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.06184,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'s'|'t'": {
+      "kk_mean": 0.0826,
+      "kk_count": 5,
+      "kk_outliers": 0,
+      "rk_mean": -0.02921,
+      "rk_count": 5,
+      "rk_outliers": 0
+    },
+    "'i'|'a'": {
+      "kk_mean": 0.057986,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": -0.038485,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'o'|Key.space": {
+      "kk_mean": 0.088902,
+      "kk_count": 5,
+      "kk_outliers": 0,
+      "rk_mean": -0.009679,
+      "rk_count": 5,
+      "rk_outliers": 0
+    },
+    "'i'|Key.space": {
+      "kk_mean": 0.065062,
+      "kk_count": 6,
+      "kk_outliers": 0,
+      "rk_mean": -0.019258,
+      "rk_count": 6,
+      "rk_outliers": 0
+    },
+    "Key.space|'n'": {
+      "kk_mean": 0.177891,
+      "kk_count": 8,
+      "kk_outliers": 0,
+      "rk_mean": 0.07026,
+      "rk_count": 8,
+      "rk_outliers": 0
+    },
+    "'n'|'a'": {
+      "kk_mean": 0.073107,
+      "kk_count": 12,
+      "kk_outliers": 0,
+      "rk_mean": -0.009066,
+      "rk_count": 12,
+      "rk_outliers": 0
+    },
+    "'k'|'o'": {
+      "kk_mean": 0.169804,
+      "kk_count": 5,
+      "kk_outliers": 0,
+      "rk_mean": 0.0942,
+      "rk_count": 5,
+      "rk_outliers": 0
+    },
+    "','|Key.space": {
+      "kk_mean": 0.088921,
+      "kk_count": 6,
+      "kk_outliers": 0,
+      "rk_mean": -0.003425,
+      "rk_count": 6,
+      "rk_outliers": 0
+    },
+    "'i'|Key.ctrl_l": {
+      "kk_mean": 0.19315,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.106527,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'r'|'o'": {
+      "kk_mean": 0.116472,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.010754,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'o'|Key.ctrl_l": {
+      "kk_mean": 0.227456,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.134129,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "Key.alt_gr|'ś'": {
+      "kk_mean": 0.05871,
+      "kk_count": 5,
+      "kk_outliers": 0,
+      "rk_mean": -0.04768,
+      "rk_count": 5,
+      "rk_outliers": 0
+    },
+    "'l'|'i'": {
+      "kk_mean": 0.16626,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.088762,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'n'|'i'": {
+      "kk_mean": 0.161165,
+      "kk_count": 6,
+      "kk_outliers": 0,
+      "rk_mean": 0.102051,
+      "rk_count": 6,
+      "rk_outliers": 0
+    },
+    "Key.space|'j'": {
+      "kk_mean": 0.173348,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.056584,
+      "rk_count": 4,
+      "rk_outliers": 0
+    },
+    "'ł'|'a'": {
+      "kk_mean": 0.114031,
+      "kk_count": 4,
+      "kk_outliers": 0,
+      "rk_mean": 0.003005,
+      "rk_count": 4,
+      "rk_outliers": 0
+    }
+  }
+}
