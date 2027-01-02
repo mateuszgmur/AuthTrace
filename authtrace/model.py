@@ -29,6 +29,8 @@ MIN_SPREAD = 0.004       # [s] dolne ograniczenie rozrzutu cechy
 CLIP = 4.0               # jedna cecha nie może zdominować wyniku
 MARGIN = 1.15            # zapas progu nad najgorszą własną sesją
 MIN_SESSIONS = 5
+WINDOW = 200             # naciśnięć w jednym oknie (monitor.py)
+WINDOW_QUANTILE = 95     # próg okna: tyle % własnych okien ma przechodzić
 
 
 def fingerprint(events: list) -> str:
@@ -106,6 +108,32 @@ def leave_one_out(sessions: list) -> list:
     """Score każdej sesji liczony przez profil zbudowany z pozostałych."""
     return [score(build_profile(sessions[:i] + sessions[i + 1:]), s)
             for i, s in enumerate(sessions)]
+
+
+def split_windows(events: list, size: int = WINDOW) -> list:
+    """
+    Tnie nagranie na pełne okna po `size` naciśnięć. Okno kończy się przed
+    naciśnięciem, które otwiera następne (tak samo tnie monitor.py).
+    """
+    starts = [i for i, e in enumerate(events) if e["event"] == "press"]
+    out = []
+    for k in range(len(starts) // size):
+        end = starts[(k + 1) * size] if (k + 1) * size < len(starts) else len(events)
+        out.append(events[starts[k * size]:end])
+    return out
+
+
+def window_threshold(recordings: list, size: int = WINDOW):
+    """
+    Próg dla okien: każde okno jest oceniane profilem zbudowanym bez nagrania,
+    z którego pochodzi. Zwraca None, gdy żadne nagranie nie ma pełnego okna.
+    """
+    sessions = [session_timings(events) for events in recordings]
+    scores = []
+    for i, events in enumerate(recordings):
+        profile = build_profile(sessions[:i] + sessions[i + 1:])
+        scores += [score(profile, session_timings(w)) for w in split_windows(events, size)]
+    return float(np.percentile(scores, WINDOW_QUANTILE)) if scores else None
 
 
 def train(sessions: list) -> dict:

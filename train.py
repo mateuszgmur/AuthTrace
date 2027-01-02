@@ -18,15 +18,20 @@ from authtrace.config import DATA_DIR, MODELS_DIR
 from authtrace.profiles import ProfileStore
 
 
-def load_sessions(user: str) -> list:
-    """[(numer sesji, czasy)] z plików raw — numerycznie posortowane."""
+def load_recordings(user: str) -> list:
+    """[(numer sesji, zdarzenia)] z plików raw — numerycznie posortowane."""
     paths = sorted((DATA_DIR / user).glob("raw_session_*.json"),
                    key=lambda p: int(p.stem.rsplit("_", 1)[1]))
     out = []
     for path in paths:
         with open(path, encoding="utf-8") as f:
-            out.append((int(path.stem.rsplit("_", 1)[1]), model.session_timings(json.load(f))))
+            out.append((int(path.stem.rsplit("_", 1)[1]), json.load(f)))
     return out
+
+
+def load_sessions(user: str) -> list:
+    """[(numer sesji, czasy)]"""
+    return [(i, model.session_timings(events)) for i, events in load_recordings(user)]
 
 
 def base_name(user: str) -> str:
@@ -61,6 +66,11 @@ def main():
         if scores:
             wrong = sum(s <= threshold for s in scores)
             print(f"   {other:<12} wpuszczone {wrong}/{len(scores)} | najbliższy score {min(scores):.2f}")
+
+    window = model.window_threshold([events for _, events in load_recordings(args.user)])
+    if window is not None:
+        profile["window"] = {"size": model.WINDOW, "threshold": window}
+        print(f"\n🪟 Próg dla okna {model.WINDOW} naciśnięć (monitor.py): {window:.2f}")
 
     model_dir = MODELS_DIR / args.user
     model_dir.mkdir(parents=True, exist_ok=True)
