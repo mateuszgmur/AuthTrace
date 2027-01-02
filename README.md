@@ -71,7 +71,7 @@ Wytrenowany model oraz scaler są zapisywane do katalogu `models/nazwa_użytkown
 
 Verify.py odpowiada za weryfikację nagranych sesji z wybranym już istniejącym profilem
 
-1. Ładuje profil wskazanego użytkownika z 'models/nazwa_użytkownika/model.pkl'
+1. Ładuje profil wskazanego użytkownika z `models/nazwa_użytkownika/model.pkl`
 2. Wczytuje jedno lub kilka nagrań 'raw_session_N.json'
 3. Wyciąga z nich czasy trzymania klawiszy i czasy przejść między parami klawiszy
 4. Liczy score, czyli odległość nagrania od profilu
@@ -83,7 +83,20 @@ Uruchamia się go za pomocą komendy:
 
 ## Monitor.py
 
-Aby pracował w tle uruchamia się go za pomocą komendy:
+Monitor.py działa w tle i zbiera dane z klawiatury w pamięci oraz pa
+
+1. Ładuje profil wskazanego użytkownika z `models/nazwa_użytkownika/model.pkl`
+2. Nasłuchuje klawiatury i zbiera naciśnięcia w paczki po x znaków w zależności od parametru, który przekażemy przy uruchomieniu
+3. Po zapełnieniu okna liczy score i porównuje go z progiem
+4. Zapisuje wynik do `logs/monitor_nazwa_użytkownika.csv`
+5. Po 3 odrzuconych oknach z rzędu oznacza w pliku alarm
+
+Aby pracował w tle (bez okna) uruchamia się go za pomocą komendy:
 
 	.venv\Scripts\pythonw.exe monitor.py --user nazwa_użytkownika --windows 100 150 200
 
+Zatrzymuje się go w Menedżerze zadań (proces `pythonw.exe`).
+
+Aby uruchomić program normalnie należy skorzystać z komendy:
+
+	python monitor.py --user nazwa_użytkownika --windows 100 150 200
