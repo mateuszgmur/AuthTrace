@@ -80,3 +80,10 @@ Verify.py odpowiada za weryfikację nagranych sesji z wybranym już istniejącym
 Uruchamia się go za pomocą komendy:
 
 	python verify.py --user nazwa_użytkownika --file data/nazwa_test/raw_session_1.json
+
+## Monitor.py
+
+Aby pracował w tle uruchamia się go za pomocą komendy:
+
+	.venv\Scripts\pythonw.exe monitor.py --user nazwa_użytkownika --windows 100 150 200
+
